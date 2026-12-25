@@ -1,0 +1,13 @@
+interface:
+  display_name: Pathframe
+  short_description: Plan, execute, verify, and recover software changes
+  default_prompt: Use $pathframe to plan and implement this change.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
