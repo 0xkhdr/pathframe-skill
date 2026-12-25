@@ -1,0 +1,17 @@
+{
+    "name": "pathframe/laravel-demo",
+    "description": "A small API-only Laravel project for practicing Pathframe.",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
