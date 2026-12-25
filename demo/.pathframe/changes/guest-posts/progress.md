@@ -195,3 +195,28 @@ revision: 3
 evidence: demo/.pathframe/changes/guest-posts/plan-003.md
 reason: Publishing only feature files would produce an incomplete change because the remote main branch does not track the existing demo scaffold.
 ```
+
+## E0015 — External publication reconciled
+
+```yaml
+type: recovery_diagnosed
+actor: brain
+evidence:
+  - User reported pushing the complete demo.
+  - Local HEAD and origin/main both point to d63cec1a06fdaa3cb5d426dd5e457256e1f0b3a5.
+  - The commit contains the complete demo project, including the implementation and workflow records.
+  - The local worktree is clean.
+  - cd demo && vendor/bin/phpunit --bootstrap vendor/autoload.php tests passed with 6 tests and 40 assertions.
+reason: The proposed revision 3 publish task is already reflected in the observed user-pushed commit; no Brain commit or push is needed.
+next_action: Invalidate the now-stale revision 3 proposal and leave the verified pushed tree unchanged.
+```
+
+## E0016 — Revision 3 proposal invalidated
+
+```yaml
+type: plan_invalidated
+actor: brain
+revision: 3
+reason: User published the complete demo project before revision 3 was approved or executed; its planned publish action is no longer pending.
+evidence: E0015
+```
